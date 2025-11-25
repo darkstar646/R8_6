@@ -133,11 +133,11 @@ public class Star {
 		frame.drawLine(xPoints[nPoints-1] ,yPoints[nPoints-1] ,xPoints[0] ,yPoints[0]);
 		
 		//frame.setColor(255, 0, 0);
-		frame.drawLine(loc_x-5, loc_y-10, loc_x-2*size-5, loc_y-2*size-10);
+		frame.drawLine(loc_x-size/2, loc_y-size, loc_x-2*size-size/2, loc_y-2*size-size);
 		//frame.setColor(0, 255, 0);
 		frame.drawLine(loc_x, loc_y, loc_x-2*size, loc_y-2*size);
 		//frame.setColor(0, 0, 255);
-		frame.drawLine(loc_x+5, loc_y+10, loc_x-2*size+5, loc_y-2*size+10);
+		frame.drawLine(loc_x+size/2, loc_y+size, loc_x-2*size+size/2, loc_y-2*size+size);
     }
 
     /** 中心座標(x, y) を (vx, vy) だけ変化させる */
